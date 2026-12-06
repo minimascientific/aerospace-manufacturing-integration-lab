@@ -5,7 +5,7 @@ A milestone is done only when every acceptance criterion in [09-acceptance-crite
 
 | Milestone | Scope | State |
 | --- | --- | --- |
-| 00 Project foundation and architecture | Scope, architecture, source models, conceptual model, KPIs, feasibility, ADRs, roadmap, acceptance criteria, GitLab docs pipeline | Implemented, documentation checks pass locally; GitLab pipeline not yet run |
+| 00 Project foundation and architecture | Scope, architecture, source models, conceptual model, KPIs, feasibility, ADRs, roadmap, acceptance criteria, GitLab docs pipeline | Implemented; documentation checks and secret detection pass locally and in GitLab CI ([pipeline #3160947772](https://gitlab.com/minimascientific/aerospace-manufacturing-integration-lab/-/pipelines/3160947772)) |
 | 01 SQL Server and simulated enterprise systems | Environment spike; Compose stack; world generator; four simulators with contracts; migrations for `landing`, `stg_*`, `ops`, roles | Planned |
 | 02 Reliable ETL pipelines | Four extract clients; staging, validation, quarantine; `xref` reconciliation; transactional loads to `core`; idempotency, recovery, run history, freshness; mappings | Planned |
 | 03 Integrated manufacturing analytics | Complete `core`; `mart` KPI views (KPI-01 to 08, P1 to P4); trace function; independent validation against the world model | Planned |

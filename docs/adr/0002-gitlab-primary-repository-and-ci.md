@@ -5,7 +5,7 @@
 ## Context
 The target role manages pipelines in GitLab with CI/CD, so GitLab CI is a learning objective
 and GitHub Actions will not be substituted. The author's other portfolio labs live in the
-`minimascientific` GitHub organization, where reviewers already look.
+`minimascientific` GitHub account, where reviewers already look.
 
 ## Decision
 - The canonical repository is a public GitLab.com project,

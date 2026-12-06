@@ -2,6 +2,27 @@
 
 Dated notes on what was learned, decided or changed, newest first.
 
+## 2026-12-06 · Milestone 00 close-out: published to GitLab with a GitHub mirror
+
+**Published.** Commit `7292acb` pushed unchanged to the public GitLab.com project
+`minimascientific/aerospace-manufacturing-integration-lab` over SSH. A GitLab push mirror
+(protected branches only, fine-grained GitHub token limited to one repository, Contents
+read/write, expires 2027-12-01) keeps `github.com/minimascientific/aerospace-manufacturing-integration-lab`
+in step. Decision on the open journal item: the mirror is enabled (ADR 0002).
+
+**First pipeline.** The push pipeline failed before any job ran ("yaml invalid", 0 jobs) because
+the GitLab account needed identity verification before using hosted runners; the YAML itself was
+valid. After verification, [pipeline #3160947772](https://gitlab.com/minimascientific/aerospace-manufacturing-integration-lab/-/pipelines/3160947772) passed: `docs`
+(`OK: 27 Markdown files, 10 Mermaid diagrams, links, ADRs and ids all valid`) and
+`secret_detection` (GitLab secrets analyzer v7.44.0, no leaks found).
+
+**Review fixes (agreed 2026-12-06).** ADR 0002 says "account" rather than "organization";
+README names GitLab as canonical; Colima added to the environments diagram; `landing` writer
+named as the extractor running as `amil_loader`; status lines updated with the pipeline result.
+History is unchanged; future commits use a GitLab-verified email.
+
+**Milestone 00 is complete.** Milestone 01 starts with the environment spike.
+
 ## 2026-12-06 · Milestone 00
 
 **Reviewed earlier labs (read-only)** for conventions to carry over: README status banner with

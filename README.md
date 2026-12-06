@@ -12,8 +12,12 @@ expected value.**
 > **Status: Milestone 00, Project foundation and architecture.** This milestone is documentation
 > and decisions only: scope, architecture, source-system models, a conceptual data model, KPI
 > definitions, a technology feasibility assessment, ten ADRs, the roadmap and acceptance
-> criteria. No pipeline, database or dashboard exists yet. Documentation checks pass locally;
-> the GitLab pipeline has not run yet. See [Roadmap](docs/08-roadmap.md).
+> criteria. No pipeline, database or dashboard exists yet. Documentation checks and secret
+> detection pass locally and in [GitLab CI](https://gitlab.com/minimascientific/aerospace-manufacturing-integration-lab/-/pipelines/3160947772). See [Roadmap](docs/08-roadmap.md).
+
+> **Canonical repository and CI/CD:**
+> [gitlab.com/minimascientific/aerospace-manufacturing-integration-lab](https://gitlab.com/minimascientific/aerospace-manufacturing-integration-lab).
+> The GitHub copy is a read-only push mirror; merge requests and pipelines live on GitLab.
 
 > **Synthetic data only.** "Larkspur Orbital Systems", its LSO-200 satellite, suppliers, parts and
 > records are fictional. The simulated systems are *inspired by* NetSuite, Arena PLM, First
