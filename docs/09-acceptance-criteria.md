@@ -7,7 +7,9 @@ will be refined into numbered tests at the start of each milestone.
 ## Milestone 00 · Project foundation and architecture
 
 Assessed 2026-12-06 in the author's workspace (`python3 scripts/check_docs.py` passing and
-Mermaid diagrams rendered with mermaid-cli). Not yet assessed on GitLab.
+Mermaid diagrams rendered with mermaid-cli), then on GitLab.com: [pipeline #3160947772](https://gitlab.com/minimascientific/aerospace-manufacturing-integration-lab/-/pipelines/3160947772)
+on commit `7292acb` passed the `docs` and `secret_detection` jobs on a hosted
+`saas-linux-small-amd64` runner, and all ten diagrams rendered on the GitHub mirror.
 
 | # | Criterion | Evidence | Result |
 | --- | --- | --- | --- |
@@ -21,9 +23,9 @@ Mermaid diagrams rendered with mermaid-cli). Not yet assessed on GitLab.
 | M00-AC8 | SQL Server on Apple Silicon, a cloud fallback, GitLab CI, Python drivers and Power BI from a Mac are assessed with dated sources and a verification plan | [07-technology-feasibility.md](07-technology-feasibility.md) | Done (research); verification is M01-AC1 |
 | M00-AC9 | Significant decisions are recorded as ADRs with context and consequences; unverified ones are marked proposed | [adr/](adr/README.md) (10 ADRs) | Done |
 | M00-AC10 | A roadmap lists milestones with states and known risks | [08-roadmap.md](08-roadmap.md) | Done |
-| M00-AC11 | Repository is initialised with licence, `.gitignore` (secrets, data files, Power BI caches), README, merge request template and a GitLab pipeline that checks documentation and scans for secrets | Repository root; `.gitlab-ci.yml`; `scripts/check_docs.py` | Done locally; GitLab run pending |
-| M00-AC12 | All Markdown links between documents resolve, every ADR has a status line, every KPI and data quality code referenced is defined | `scripts/check_docs.py` | Pass (local) |
-| M00-AC13 | Every Mermaid diagram renders without errors | mermaid-cli render of all diagrams | Pass (local) |
+| M00-AC11 | Repository is initialised with licence, `.gitignore` (secrets, data files, Power BI caches), README, merge request template and a GitLab pipeline that checks documentation and scans for secrets | Repository root; `.gitlab-ci.yml`; `scripts/check_docs.py` | Done; GitLab pipeline #3160947772 passed |
+| M00-AC12 | All Markdown links between documents resolve, every ADR has a status line, every KPI and data quality code referenced is defined | `scripts/check_docs.py` | Pass (local and GitLab CI) |
+| M00-AC13 | Every Mermaid diagram renders without errors | mermaid-cli render of all diagrams | Pass (local; GitHub mirror) |
 | M00-AC14 | All data is described as synthetic; no document implies access to real vendor or employer systems | Disclaimers in README and 01; review | Done |
 
 ## Preliminary exit criteria for later milestones

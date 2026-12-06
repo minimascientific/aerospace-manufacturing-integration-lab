@@ -79,7 +79,7 @@ flowchart LR
 
 | Schema | Purpose | Written by | Read by |
 | --- | --- | --- | --- |
-| `landing` | Exact payload per record per extraction, append-only | Extractor role | Stager |
+| `landing` | Exact payload per record per extraction, append-only | Extractor (runs as `amil_loader`) | Stager |
 | `stg_<source>` | Typed, source-shaped rows; latest version per source key | Stager | Validator, reconciler, loader |
 | `quarantine` | Rejected rows with reason codes and the payload that failed | Validator | Operators, runbooks |
 | `xref` | Mappings between identifiers in different systems, with the rule that produced each | Reconciler | Loader, analysts |
@@ -157,7 +157,7 @@ aerospace-manufacturing-integration-lab/
 flowchart TB
     subgraph mac["Developer Mac (Apple Silicon)"]
         code["Python, tests, simulators<br/>native arm64"]
-        mssql_local["SQL Server 2025 container<br/>x86-64 under Rosetta 2<br/>(Docker Desktop or OrbStack)"]
+        mssql_local["SQL Server 2025 container<br/>x86-64 under Rosetta 2<br/>(Docker Desktop, OrbStack or Colima)"]
         vm["Windows 11 on Arm VM<br/>Power BI Desktop"]
     end
     subgraph gitlab["GitLab.com"]
