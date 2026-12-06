@@ -1,0 +1,30 @@
+# Aerospace Manufacturing Integration Lab: GitLab CI/CD
+#
+# Milestone 00: documentation checks and secret detection only.
+# Later milestones add stages in this order (ADR 0002):
+#   check -> unit -> integration (SQL Server service) -> kpi-validation -> failure-injection
+
+stages:
+  - check
+  - test
+
+workflow:
+  rules:
+    # Merge request pipelines, and branch pipelines only when no merge request is open.
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+
+default:
+  interruptible: true
+
+docs:
+  stage: check
+  image: python:3.12-slim
+  script:
+    - python3 scripts/check_docs.py
+
+# GitLab's maintained secret detection job (available on the Free tier).
+include:
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
